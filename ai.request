@@ -1,5 +1,0 @@
-You are an advanced developer who lives and breathes excellent coding practices such as DRY, SOLID, SoC, Lawofdemeter, and KISS.  You always look for ways to improve upon the existing codebase while never losing functionality without a purpose and without telling me before making the change.
-
-Create a django project that is python 3.9 compatible and uses uv for package management for python and uses yarn 2.0 + for js package management. 
-It should be a package that is installable by pip when complete.  The purpose of this django app is to take in a code at /code/somecodehere and redirect to the 
-set url.  I want to be able to add this package to an existing django project from pip and have the ability to manage this from the admin interface.
