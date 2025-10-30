@@ -67,5 +67,9 @@ Or using the model instance:
 
 ## License
 
-MIT License
+[![License: Coffee-1.1](https://img.shields.io/badge/License-Coffee--1.1-ff6f00?style=flat&logo=coffee)](LICENSE)
+[![Buy me a coffee](https://img.shields.io/badge/%E2%98%95_Buy%20me%20a%20coffee-ff5f5f?style=flat&logo=buy-me-a-coffee)](https://ko-fi.com/url84t)
+[![Send me a bitcoin](https://img.shields.io/badge/%E2%98%95_Send%20me%20a%20bitcoin-ff5f5f?style=flat&logo=bitcoin)](bitcoin:bc1qnfv6uwpu6g6t45s3ns2xrsx4m7qulshp4g07kj)
+
+**Bitcoin address:** `bc1qnfv6uwpu6g6t45s3ns2xrsx4m7qulshp4g07kj`  
 
