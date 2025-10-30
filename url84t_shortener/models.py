@@ -62,7 +62,7 @@ class ShortUrl(models.Model):
     
     def get_absolute_url(self):
         """Get the absolute URL for this shortcut."""
-        return reverse('url_shortener:redirect', kwargs={'code': self.code})
+        return reverse('url84t_shortener:redirect', kwargs={'code': self.code})
     
     def increase_hits(self):
         """Increment the hit counter for this URL."""

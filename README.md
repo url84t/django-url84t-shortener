@@ -19,21 +19,21 @@ A reusable Django app that provides URL shortening functionality. It allows you 
 
 ## Quick start
 
-1. Add "url_shortener" to your INSTALLED_APPS setting:
+1. Add "url84t_shortener" to your INSTALLED_APPS setting:
 
 ```
 INSTALLED_APPS = [
     ...
-    'url_shortener',
+    'url84t_shortener',
 ]
 ```
 
-2. Include the url_shortener URLconf in your project urls.py:
+2. Include the url84t_shortener URLconf in your project urls.py:
 ```
 from django.urls import path, include
 urlpatterns = [
     ...
-    path('', include('url_shortener.urls')),
+    path('', include('url84t_shortener.urls')),
 ]
 ```
 
@@ -58,7 +58,7 @@ urlpatterns = [
 ### Using in templates
 
 You can generate links to your short URLs in templates:
-```<a href="{% url 'url_shortener:redirect' 'yourcode' %}">Your short link</a>```
+```<a href="{% url 'url84t_shortener:redirect' 'yourcode' %}">Your short link</a>```
 
 
 Or using the model instance:

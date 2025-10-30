@@ -63,6 +63,9 @@ Thumbs.db
 # personal files
 ai.request
 
+# PyPI.org
+.pypirc
+
 # Test coverage
 htmlcov/
 .tox/
